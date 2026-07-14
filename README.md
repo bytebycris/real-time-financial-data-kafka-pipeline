@@ -33,7 +33,7 @@ The project uses `requirements.txt` files to manage the Python dependencies for 
 
 1. Clone the project repository:
    ```
-   git clone https://github.com/hawa1222/real-time-data-processing.git
+   git clone https://github.com/bytebycris/real-time-financial-data-kafka-pipeline.git
    ```
 
 2. Navigate to the project directory:
